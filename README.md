@@ -5,7 +5,7 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"></a> </p>
 
-- 👯 I’m looking to collaborate on [Customer Verification Application](https://cva.its.com.pk/)
+- 👯 I’m looking to collaborate on [BSMS](https://bsms.its.com.pk/))
 
 - 🤝 I’m looking for help with [NOTIFY – WhatsApp-Based Order Automation & Engagement System](https://notify-app.its.com.pk:5080/login)
 
